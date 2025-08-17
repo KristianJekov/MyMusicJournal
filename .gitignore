@@ -1,0 +1,42 @@
+# --- Python / Django ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+venv/
+ENV/
+env/
+.venv/
+# DB files (keep migrations, ignore local DB)
+db.sqlite3
+*.sqlite3
+
+# Django static/media (if generated)
+staticfiles/
+media/
+
+# --- Node / React / Vite ---
+node_modules/
+dist/
+.cache/
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Misc ---
+*.zip
